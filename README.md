@@ -13,8 +13,8 @@
 <a href="https://cv.sriley.dev">
 <img title="My CV" src="https://custom-icon-badges.demolab.com/badge/CV-46a2f1.svg?color=46a2f1&style=flat-square&labelColor=46a2f1&logo=log"/>
 </a>
-<a href="mailto:academic@sriley.dev">
-<img title="My Email" src="https://custom-icon-badges.demolab.com/badge/academic@sriley.dev-46a2f1.svg?color=46a2f1&style=flat-square&labelColor=46a2f1&logo=mail"/>
+<a href="mailto:me@sriley.dev">
+<img title="My Email" src="https://custom-icon-badges.demolab.com/badge/me@sriley.dev-46a2f1.svg?color=46a2f1&style=flat-square&labelColor=46a2f1&logo=mail"/>
 </a>
 <br>
 <a href="https://orcid.org/0000-0001-7949-9163">
